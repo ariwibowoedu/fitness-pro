@@ -1,0 +1,1 @@
+import{_ as e,c as o,a as s,o as n}from"./index-8SHlj15i.js";const a={},c={class:"max-w-7xl mx-auto items-center px-4 lg:px-4"};function r(p,t,x,d,l,_){return n(),o("div",c,[...t[0]||(t[0]=[s("h1",{class:"text-3xl font-thin text-center p-8"},"Not Found",-1)])])}const f=e(a,[["render",r]]);export{f as default};

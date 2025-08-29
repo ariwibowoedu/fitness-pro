@@ -1,0 +1,1 @@
+import{_ as t,c as o,a as s,o as a}from"./index-8SHlj15i.js";const n={},c={class:"max-w-7xl mx-auto items-center px-4 lg:px-4"};function r(l,e,p,x,_,i){return a(),o("div",c,[...e[0]||(e[0]=[s("h1",{class:"text-3xl font-thin text-center p-8"},"Blog Page",-1)])])}const f=t(n,[["render",r]]);export{f as default};
